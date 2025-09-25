@@ -34,6 +34,20 @@ h1 {
     font-size: 16px;
 }
 
+#todo-due {
+    margin-left: 8px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+#todo-priority {
+    margin-left: 8px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
 #todo-form button {
     padding: 10px 15px;
     border: none;
@@ -59,6 +73,42 @@ h1 {
     border-bottom: 1px solid #eee;
 }
 
+.todo-item .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.todo-item .right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 12px;
+    color: #666;
+}
+
+.meta .due {
+    color: #333;
+}
+
+.priority {
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: capitalize;
+    font-size: 11px;
+    color: white;
+}
+.priority.low { background: #6c757d; }
+.priority.medium { background: #007bff; }
+.priority.high { background: #dc3545; }
+
 .todo-item.completed span {
     text-decoration: line-through;
     color: #aaa;
@@ -77,3 +127,43 @@ h1 {
     padding: 5px 10px;
     cursor: pointer;
 }
+
+.edit-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+.edit-form {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+}
+.edit-form .edit-input { flex: 1; padding: 6px; border-radius: 6px; border: 1px solid #ddd; }
+.edit-form .edit-date, .edit-form .edit-priority { padding: 6px; border-radius: 6px; border: 1px solid #ddd; }
+.save-btn { background: #28a745; color: #fff; border: none; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.cancel-btn { background: #6c757d; color: #fff; border: none; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.filters { display: flex; gap: 6px; }
+.filter-btn { background: transparent; border: 1px solid #ddd; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.filter-btn.active { background: #007bff; color: white; border-color: #007bff; }
+
+.actions { display: flex; gap: 8px; align-items: center; }
+#search-input { padding: 8px; border-radius: 6px; border: 1px solid #ddd; }
+#clear-completed { padding: 8px 10px; border-radius: 6px; border: none; background: #6c757d; color: #fff; cursor: pointer; }
+
+.counts { font-size: 13px; color: #555; margin-bottom: 8px; }
+
+.edit-input { width: 100%; padding: 6px; font-size: 15px; }
